@@ -66,6 +66,10 @@ file. Mozilla changes it every couple of weeks. To create a new version:
 
 # News and Noteworthy
 
+v1.0.3 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `com.helger.nss.CNssVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-nss-version.properties`
+
 v1.0.2 - 2026-11-10
 * Updated to Mozilla NSS v2.94
 
